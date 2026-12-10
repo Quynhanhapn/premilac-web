@@ -125,3 +125,23 @@ main #tin-tuc{padding-block:48px}.news img{aspect-ratio:2.3}.news h3{font-size:c
 main section.meadow,main section.table-scene,main section.producer{padding:0}
 
 .meadow .wrap{margin-block:0}.meadow h1{font-size:clamp(42px,4.85vw,76px)}html[lang=en] .meadow h1{max-width:9em}@media(max-width:720px){.meadow h1{font-size:clamp(37px,8vw,50px)}.meadow .wrap{padding-top:28px}.pouches{width:72%;right:14%;height:48%}.table-copy{margin-left:45%}}
+
+/* Homepage proportions matched to the approved desktop composition. */
+h1,h2,h3{font-weight:760}
+header{width:90%;max-width:1510px;min-height:clamp(66px,6.35vw,90px)}
+header img{width:clamp(144px,17vw,218px)}
+.meadow h1:after,#tin-tuc h2:after{content:"";display:block;width:1.38em;height:5px;background:#ec78ac;border-radius:5px;margin:.34em 0}
+@media(min-width:721px){
+.meadow{height:39.2vw;max-height:680px;min-height:310px}
+.meadow h1{font-size:clamp(44px,5.55vw,86px);line-height:1.08;margin-bottom:.35em}
+.meadow h1:after{margin-bottom:.38em}
+.pouches{right:8.4%;bottom:11%;width:44%;height:76%;align-items:center}
+.pouches img{width:54%;height:100%;transform:rotate(-5deg)}
+.pouches img+img{margin-left:-6%;height:98%;transform:rotate(6deg)}
+main .table-scene{height:34vw;max-height:550px;min-height:290px;border-top:8px solid white}
+.table-scene:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 43%,#fffdf8e8 67%,#fffdf9 100%)}
+.table-scene>img{left:11.3%;width:32%;height:101%;bottom:-1.7%}
+.table-copy{margin-left:68%;padding-right:2%}.table-copy h2{font-size:clamp(34px,4.6vw,68px)}.table-copy p{font-size:clamp(16px,1.8vw,24px)}
+main .producer{position:relative;grid-template-columns:38% 62%;background:white;border-block:9px solid white}.producer>div{padding:2.2vw 1vw 2.2vw 4vw;z-index:1}.producer>img{position:absolute;right:0;top:0;width:72%;height:100%;max-height:none;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)}.producer ul{margin-top:1.2vw}.producer li{font-size:clamp(17px,2vw,28px)}
+main #tin-tuc{width:92%;max-width:1540px;padding:22px 0 26px}.news{grid-template-columns:1.34fr 1fr;gap:16px}.news img{height:clamp(140px,19.5vw,300px);object-fit:cover;margin-bottom:5px;border-radius:9px}.news h3{font-size:clamp(18px,1.9vw,27px)}
+}
